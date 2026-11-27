@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gomes Silva Imóveis - Encontre o imóvel ideal para alugar no Rio de Janeiro. Casas, apartamentos e kits com os melhores preços." />
+  <title>Gomes Silva Imóveis | Aluguel no RJ</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#inicio" class="logo" aria-label="Gomes Silva Imóveis - Início">
+        <i class="fa-solid fa-house-chimney"></i>
+        <span>Gomes Silva <strong>Imóveis</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#imoveis" class="nav__link">Imóveis</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5521980588535?text=Ol%C3%A1%2C%20vim%20pelo%20site%20Gomes%20Silva%20Im%C3%B3veis%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="btn btn--whatsapp header__cta">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Fale no WhatsApp</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <div class="container hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">Encontre o imóvel ideal para <span>alugar</span> no Rio de Janeiro</h1>
+        <p class="hero__subtitle">
+          Casas, apartamentos e kits mobiliados com os melhores preços e localizações. 
+          Atendimento rápido e direto pelo WhatsApp.
+        </p>
+        <div class="hero__actions">
+          <a href="#imoveis" class="btn btn--primary">Ver Imóveis</a>
+          <a href="https://wa.me/5521980588535?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20im%C3%B3veis%20dispon%C3%ADveis." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn btn--whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Atendimento
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FILTROS ================= -->
+  <section class="filters" aria-label="Filtros de imóveis">
+    <div class="container filters__container">
+      <h2 class="section-title">Imóveis Disponíveis</h2>
+      <div class="filters__buttons" id="filters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="casa">Casas</button>
+        <button class="filter-btn" data-filter="apartamento">Apartamentos</button>
+        <button class="filter-btn" data-filter="kit">Kits</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LISTA DE IMÓVEIS ================= -->
+  <main>
+    <section class="properties" id="imoveis" aria-label="Lista de imóveis para alugar">
+      <div class="container">
+        <div class="properties__grid" id="properties-grid">
+          <!-- Os cards serão renderizados via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="about" id="sobre">
+      <div class="container about__container">
+        <div class="about__text">
+          <h2 class="section-title">Sobre a Gomes Silva Imóveis</h2>
+          <p>
+            Somos uma imobiliária dedicada a conectar pessoas ao imóvel ideal para alugar 
+            no Rio de Janeiro. Trabalhamos com transparência, agilidade e atendimento 
+            personalizado para facilitar a sua busca.
+          </p>
+          <ul class="about__list">
+            <li><i class="fa-solid fa-circle-check"></i> Imóveis verificados e com documentação em dia</li>
+            <li><i class="fa-solid fa-circle-check"></i> Atendimento direto pelo WhatsApp</li>
+            <li><i class="fa-solid fa-circle-check"></i> Suporte durante toda a locação</li>
+          </ul>
+        </div>
+        <div class="about__image">
+          <i class="fa-solid fa-building"></i>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="contact" id="contato">
+    <div class="container contact__container">
+      <h2 class="section-title">Entre em Contato</h2>
+      <p class="contact__text">
+        Tem interesse em algum imóvel ou quer saber mais sobre outras opções? 
+        Fale com a gente agora mesmo!
+      </p>
+      <a href="https://wa.me/5521980588535?text=Ol%C3%A1%2C%20vim%20pelo%20site%20Gomes%20Silva%20Im%C3%B3veis%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="btn btn--whatsapp btn--lg">
+        <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+  <a href="https://wa.me/5521980588535?text=Ol%C3%A1%2C%20vim%20pelo%20site%20Gomes%20Silva%20Im%C3%B3veis%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="whatsapp-float" 
+     aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <i class="fa-solid fa-house-chimney"></i>
+        <span>Gomes Silva <strong>Imóveis</strong></span>
+        <p>Seu próximo lar está aqui.</p>
+      </div>
+
+      <div class="footer__links">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#imoveis">Imóveis</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h3>Contato</h3>
+        <p>
+          <i class="fa-brands fa-whatsapp"></i>
+          <a href="https://wa.me/5521980588535" target="_blank" rel="noopener noreferrer">(21) 98058-8535</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>
+        © <span id="year"></span> Gomes Silva Imóveis. Todos os direitos reservados.
+      </p>
+      <p>
+        Criado por 
+        <a href="https://portfoliolordneco.vercel.app/" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="footer__creator">
+           Lord Neco
+        </a>
+      </p>
+    </div>
+  </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>

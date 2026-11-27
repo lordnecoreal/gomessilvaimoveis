@@ -1,0 +1,202 @@
+/* ============================================================
+   TABLETS (até 992px)
+============================================================ */
+@media (max-width: 992px) {
+  .hero__title {
+    font-size: 2.3rem;
+  }
+
+  .about__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about__image {
+    height: 260px;
+    order: -1;
+  }
+
+  .footer__container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ============================================================
+   MOBILE (até 768px)
+============================================================ */
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  .header__container {
+    height: 66px;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
+  .logo span {
+    display: none;
+  }
+
+  .logo span strong {
+    display: inline;
+  }
+
+  .header__cta span {
+    display: none;
+  }
+
+  .header__cta {
+    padding: 10px 14px;
+    font-size: 1.2rem;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  /* Menu mobile */
+  .nav {
+    position: fixed;
+    top: 66px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-150%);
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 20px 20px;
+  }
+
+  .nav__list li {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .nav__list li:last-child {
+    border-bottom: none;
+  }
+
+  .nav__link {
+    display: block;
+    padding: 14px 0;
+    font-size: 1rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 120px 0 60px;
+  }
+
+  .hero__title {
+    font-size: 1.85rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  /* Grid */
+  .properties__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .filters__buttons {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 9px 18px;
+    font-size: 0.88rem;
+  }
+
+  /* About */
+  .about {
+    padding: 60px 0;
+  }
+
+  .about__image i {
+    font-size: 6rem;
+  }
+
+  /* Contato */
+  .contact {
+    padding: 60px 0;
+  }
+
+  /* Botão flutuante */
+  .whatsapp-float {
+    width: 54px;
+    height: 54px;
+    font-size: 1.7rem;
+    bottom: 18px;
+    right: 18px;
+  }
+
+  /* Rodapé */
+  .footer__container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer__brand {
+    align-items: center;
+  }
+
+  .footer__contact p {
+    justify-content: center;
+  }
+}
+
+/* ============================================================
+   MOBILE PEQUENO (até 400px)
+============================================================ */
+@media (max-width: 400px) {
+  .hero__title {
+    font-size: 1.55rem;
+  }
+
+  .property-card__price {
+    font-size: 1.5rem;
+  }
+
+  .property-card__image {
+    height: 180px;
+  }
+}
